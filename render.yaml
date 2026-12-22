@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: caja-clara-demo
+    runtime: docker
+    plan: free
+    healthCheckPath: /salud/
+    envVars:
+      - key: DJANGO_SECRET_KEY
+        generateValue: true
