@@ -1,4 +1,4 @@
-# Caja Clara (demo de portfolio)
+# Caja Clara
 
 Sistema de flujo de caja para pymes: cuánta plata entra, cuánta sale y cuánto deben los clientes.
 
