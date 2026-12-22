@@ -2,6 +2,15 @@
 
 Sistema de flujo de caja para pymes: cuánta plata entra, cuánta sale y cuánto deben los clientes.
 
+## Ver la demo
+
+**👉 https://caja-clara-demo.onrender.com**
+
+1. Abre el link. La primera carga puede tardar cerca de un minuto, porque el servidor gratuito se duerme cuando no se usa.
+2. Presiona **Entrar a la demo**. No hace falta registrarse.
+
+Para probar la API directamente: usuario `demo`, clave `demo-cajaclara`, en `POST /api/auth/login/`. Son credenciales públicas y solo dan acceso a datos de ejemplo.
+
 ![Panel principal](docs/dashboard.png)
 
 Proyecto grupal del Bootcamp Talento Digital. Esta es una copia independiente, preparada para funcionar como demo pública. El repositorio del equipo, con el historial y la autoría de cada parte, es [RonnieRBG/td_cajaclara](https://github.com/RonnieRBG/td_cajaclara).
@@ -13,7 +22,7 @@ Proyecto grupal del Bootcamp Talento Digital. Esta es una copia independiente, p
 - Revisar deudas vencidas o por vencer, con un recordatorio sugerido.
 - Comparar meses y exportar el resumen a Excel.
 
-Se entra con un botón, sin registro. Los datos son de ejemplo y vuelven a su estado inicial cada vez que el servidor se reinicia.
+Los datos son de ejemplo y vuelven a su estado inicial cada vez que el servidor se reinicia.
 
 ## Tecnologías
 
